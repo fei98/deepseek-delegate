@@ -1,0 +1,4 @@
+interface:
+  display_name: "DeepSeek Flash 协作"
+  short_description: "Codex 负责决策和验收，通过 OpenCode 将适合的工作交给 DeepSeek Flash"
+  default_prompt: "使用 $deepseek-delegate 完成这项任务。请你把握全局和关键信息，把适合的工作交给 Flash，简单步骤直接处理，最后独立验收。"

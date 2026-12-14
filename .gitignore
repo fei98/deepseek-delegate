@@ -1,0 +1,37 @@
+# Local credentials and runtime data
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.local
+*.log
+*.sqlite*
+*.db
+*.db-*
+auth.json
+credentials*
+opencode.json
+opencode.jsonc
+.opencode/
+.codex/
+deepseek-state/
+flash-task-*/
+flash-review-*/
+TASK.txt
+base.json
+changes.diff
+report.txt
+
+# Development files
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
